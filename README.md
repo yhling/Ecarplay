@@ -29,7 +29,7 @@
 
 ### On the road
 
-<video src="screenshots/IMG_4766_720p.mp4" width="360" controls playsinline></video>
+https://github.com/user-attachments/assets/86b9bb8e-a494-407b-b18c-a25e0540289c
 
 CarPlay on a Proton X50 head unit — maps, music, and the home screen.
 
