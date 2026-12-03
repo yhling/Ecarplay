@@ -19,9 +19,10 @@
 
 ## Quick Start
 
-1. **Install on the head unit** — Install `EcarPlay-0.1.00.apk` on the vehicle's Android head unit (do not install on your iPhone).
-2. **Activate your vehicle** — Power on the vehicle so the head unit can read its VIN, enter your registered email address, and tap **Request license**.
-3. **Connect your iPhone**:
+1. **Prerequisites** — Make sure your X50 IHU is [running on ATLAS firmware 617/618](https://github.com/xeon1989/Proton-X50-IHU-Upgrade-Downgrade).
+2. **Install on the head unit** — Install `EcarPlay-0.1.00.apk` on the vehicle's Android head unit (do not install on your iPhone). See [here](https://github.com/xeon1989/Proton-X50-APK-Installer-ATLAS/blob/main/Install_Your_Own_Apps.md) on how to sideload.
+3. **Activate your vehicle** — Power on the vehicle so the head unit can read its VIN, enter your registered email address, and tap **Request license**.
+4. **Connect your iPhone**:
    - **Wireless:** Hotspot is activated automatically on app launch, pair or select your iPhone in **Choose iPhone**, and tap **Connect wireless**.
    - **Wired:** Plug your iPhone into the car's data USB port and tap **Connect USB**.
 
