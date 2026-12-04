@@ -15,7 +15,7 @@
 
 | File | Version | Package | Min Android | SHA-256 |
 | --- | --- | --- | --- | --- |
-| [EcarPlay-0.1.01.apk](EcarPlay-0.1.01.apk) | `0.1.01` (`versionCode = 2`) | `com.shihab.diplay` | Android 5.0+ (API 21) | `4b6eec3046db1a125b8a3674a7988c1aa40fcec5a46aa42eab6a68af772441a5` |
+| [EcarPlay-0.1.01.apk](EcarPlay-0.1.01.apk) | `0.1.01` (`versionCode = 2`) | `com.shihab.diplay` | Android 5.0+ (API 21) | `eb80c942b178bd77c7e554345061c1f41d0d227c17d879463a58216b7a59ec9b` |
 
 ## Quick Start
 
