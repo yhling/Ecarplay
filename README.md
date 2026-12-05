@@ -11,16 +11,16 @@
 - **Tailored for Automotive Displays** — Adaptive layout for `1920×720` ultrawide and standard head-unit screens, automatic vehicle day/night switching, system-bar hiding, and independent media/navigation audio routing.
 - **Signed In-App Updates** — Check, verify, and install signed EcarPlay releases directly from **Settings → About → Check for updates** (including `/system/app` self-updating on E01 units).
 
-## Download (`v0.1.01`)
+## Download (`v0.1.02`)
 
 | File | Version | Package | Min Android | SHA-256 |
 | --- | --- | --- | --- | --- |
-| [EcarPlay-0.1.01.apk](EcarPlay-0.1.01.apk) | `0.1.01` (`versionCode = 2`) | `com.shihab.diplay` | Android 5.0+ (API 21) | `eb80c942b178bd77c7e554345061c1f41d0d227c17d879463a58216b7a59ec9b` |
+| [EcarPlay-0.1.02.apk](EcarPlay-0.1.02.apk) | `0.1.02` (`versionCode = 3`) | `com.shihab.diplay` | Android 5.0+ (API 21) | `611da8efc692ce440befdeb02131b81b9e5ec7a74b53b86f931e107258a699bd` |
 
 ## Quick Start
 
 1. **Prerequisites** — Make sure your X50 IHU is [running on ATLAS firmware 617/618](https://github.com/xeon1989/Proton-X50-IHU-Upgrade-Downgrade).
-2. **Install on the head unit** — Install `EcarPlay-0.1.01.apk` on the vehicle's Android head unit (do not install on your iPhone). See [here](https://github.com/xeon1989/Proton-X50-APK-Installer-ATLAS/blob/main/Install_Your_Own_Apps.md) on how to sideload.
+2. **Install on the head unit** — Install `EcarPlay-0.1.02.apk` on the vehicle's Android head unit (do not install on your iPhone). See [here](https://github.com/xeon1989/Proton-X50-APK-Installer-ATLAS/blob/main/Install_Your_Own_Apps.md) on how to sideload.
 3. **Activate your vehicle** — Power on the vehicle so the head unit can read its VIN, enter your registered email address, and tap **Request license**.
 4. **Connect your iPhone**:
    - **Wireless:** Hotspot is activated automatically on app launch, pair or select your iPhone in **Choose iPhone**, and tap **Connect wireless**.
